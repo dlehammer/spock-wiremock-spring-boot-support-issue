@@ -16,7 +16,7 @@ dependencies {
 
     testImplementation 'org.spockframework:spock-spring'
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
-    testImplementation 'org.wiremock.integrations:wiremock-spring-boot:4.0.8'
+    testImplementation 'org.wiremock.integrations:wiremock-spring-boot:4.0.9'
 
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }

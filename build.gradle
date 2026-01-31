@@ -18,6 +18,9 @@ dependencies {
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
     testImplementation 'org.wiremock.integrations:wiremock-spring-boot:4.0.9'
 
+// Suggested workaround from https://github.com/spockframework/spock/issues/2295#issuecomment-3819082109
+    testImplementation 'ru.vyarus:spock-junit5:1.2.0'
+
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 

@@ -28,9 +28,6 @@ class BasicUsageSpec extends Specification {
      */
     void returns_a_ping() {
         given:
-            // workaround ~ disabling causes stubFor setup failure
-            WireMock.configureFor('localhost', wiremockServerPort)
-
             stubFor(get('/ping').willReturn(ok('pong')))
 
             RestClient client = RestClient.create()
